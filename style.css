@@ -1,0 +1,21 @@
+body{
+    background-color: yellowgreen;
+}
+
+.intro{
+    display: flex;
+    height: 50%;
+    width: 50%;
+    border: 15% solid yellow;
+    align-items: center;
+    color: white;
+}
+.amarelo{
+    color: yellow;
+}
+.verde{
+    color: green;
+}
+.azul{
+    color: blue;
+}
