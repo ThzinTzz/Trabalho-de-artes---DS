@@ -19,3 +19,10 @@ body{
 .azul{
     color: blue;
 }
+@media (max-width: 768px) {
+    .intro{
+        display: flex;
+        width: 85%;
+        align-items: center;
+    }
+}
